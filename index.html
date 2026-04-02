@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="TN Pathway – Tamil Nadu Higher Education Guide for +2 HSC Students and Parents. Find colleges, cutoffs, fees, courses in Tamil and English.">
+<meta property="og:title" content="TN Pathway – Tamil Nadu College Admission Guide 2025">
+<meta property="og:description" content="Find the right college and course after +2. Bilingual Tamil & English. Free guide for all TN students.">
+<meta property="og:type" content="website">
+<title>TN Pathway – Tamil Nadu College Guide 2025</title>
+<style>
+  :root {
+    --saffron: #D97706;
+    --saffron-light: #FEF3C7;
+    --saffron-mid: #FCD34D;
+    --teal: #0F766E;
+    --teal-light: #CCFBF1;
+    --teal-mid: #2DD4BF;
+    --red: #B91C1C;
+    --red-light: #FEE2E2;
+    --blue: #1D4ED8;
+    --blue-light: #DBEAFE;
+    --green: #15803D;
+    --green-light: #DCFCE7;
+    --gray-50: #F9FAFB;
+    --gray-100: #F3F4F6;
+    --gray-200: #E5E7EB;
+    --gray-300: #D1D5DB;
+    --gray-400: #9CA3AF;
+    --gray-600: #4B5563;
+    --gray-700: #374151;
+    --gray-900: #111827;
+    --radius: 10px;
+    --radius-sm: 6px;
+    --shadow: 0 1px 3px rgba(0,0,0,0.08);
+    --shadow-md: 0 4px 12px rgba(0,0,0,0.10);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, 'Noto Sans Tamil', BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--gray-50); color: var(--gray-900); font-size: 15px; line-height: 1.6; }
+  a { color: var(--teal); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  /* NAV */
+  nav { background: white; border-bottom: 1px solid var(--gray-200); padding: 0 16px; position: sticky; top: 0; z-index: 100; }
+  .nav-inner { max-width: 860px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; height: 56px; }
+  .logo { display: flex; align-items: center; gap: 10px; }
+  .logo-icon { width: 36px; height: 36px; background: linear-gradient(135deg, var(--saffron), #B45309); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+  .logo-text { font-size: 17px; font-weight: 700; color: var(--gray-900); letter-spacing: -0.3px; }
+  .logo-sub { font-size: 11px; color: var(--gray-400); }
+  .lang-toggle { display: flex; background: var(--gray-100); border-radius: 8px; padding: 3px; gap: 2px; }
+  .lang-btn { padding: 5px 12px; border-radius: 6px; border: none; background: transparent; font-size: 13px; cursor: pointer; color: var(--gray-600); font-weight: 500; transition: all 0.15s; }
+  .lang-btn.active { background: white; color: var(--teal); box-shadow: var(--shadow); }
+
+  /* HERO */
+  .hero { background: linear-gradient(135deg, #FFFBEB 0%, #F0FDFA 100%); border-bottom: 1px solid var(--gray-200); padding: 28px 16px 24px; }
+  .hero-inner { max-width: 860px; margin: 0 auto; }
+  .hero h1 { font-size: clamp(20px, 4vw, 28px); font-weight: 700; color: var(--gray-900); margin-bottom: 6px; letter-spacing: -0.5px; }
+  .hero p { font-size: 14px; color: var(--gray-600); margin-bottom: 18px; max-width: 560px; }
+  .hero-stats { display: flex; gap: 16px; flex-wrap: wrap; }
+  .stat-chip { background: white; border: 1px solid var(--gray-200); border-radius: 8px; padding: 8px 14px; font-size: 13px; }
+  .stat-chip strong { color: var(--teal); font-size: 16px; display: block; }
+  .stat-chip span { color: var(--gray-600); font-size: 11px; }
+
+  /* DEADLINE BANNER */
+  .deadline-wrap { max-width: 860px; margin: 16px auto 0; padding: 0 16px; }
+  .deadline-banner { background: var(--saffron-light); border: 1px solid var(--saffron-mid); border-radius: var(--radius); padding: 12px 16px; display: flex; gap: 12px; align-items: flex-start; }
+  .dl-icon { font-size: 20px; flex-shrink: 0; margin-top: 1px; }
+  .dl-title { font-size: 13px; font-weight: 600; color: #92400E; margin-bottom: 4px; }
+  .dl-items { display: flex; flex-wrap: wrap; gap: 8px; }
+  .dl-item { background: white; border: 1px solid var(--saffron-mid); border-radius: 20px; padding: 3px 10px; font-size: 11px; color: #78350F; font-weight: 500; }
+
+  /* MAIN */
+  main { max-width: 860px; margin: 0 auto; padding: 20px 16px 60px; }
+  .section-label { font-size: 11px; font-weight: 600; color: var(--gray-400); text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 10px; }
+
+  /* SEARCH + FILTERS */
+  .search-block { background: white; border: 1px solid var(--gray-200); border-radius: var(--radius); padding: 16px; margin-bottom: 16px; box-shadow: var(--shadow); }
+  .search-row { display: flex; gap: 8px; margin-bottom: 14px; }
+  .search-input { flex: 1; border: 1.5px solid var(--gray-200); border-radius: var(--radius-sm); padding: 10px 14px; font-size: 14px; outline: none; transition: border-color 0.15s; }
+  .search-input:focus { border-color: var(--teal); }
+  .search-btn { background: var(--teal); color: white; border: none; border-radius: var(--radius-sm); padding: 10px 18px; font-size: 14px; cursor: pointer; font-weight: 600; white-space: nowrap; }
+
+  .marks-block { margin-bottom: 14px; }
+  .marks-label-row { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 6px; }
+  .marks-label { font-size: 13px; color: var(--gray-600); }
+  .marks-val { font-size: 22px; font-weight: 700; color: var(--teal); }
+  .marks-denom { font-size: 13px; color: var(--gray-400); }
+  input[type=range] { width: 100%; accent-color: var(--teal); height: 4px; cursor: pointer; }
+  .marks-hint { display: flex; justify-content: space-between; font-size: 11px; color: var(--gray-400); margin-top: 4px; }
+
+  .filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; margin-top: 10px; }
+  select { border: 1.5px solid var(--gray-200); border-radius: var(--radius-sm); padding: 8px 10px; font-size: 13px; color: var(--gray-700); background: white; outline: none; cursor: pointer; width: 100%; }
+  select:focus { border-color: var(--teal); }
+
+  /* STREAM GRID */
+  .stream-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 20px; }
+  @media(max-width: 480px) { .stream-grid { grid-template-columns: repeat(2, 1fr); } }
+  .stream-card { background: white; border: 1.5px solid var(--gray-200); border-radius: var(--radius); padding: 12px 8px; text-align: center; cursor: pointer; transition: all 0.15s; }
+  .stream-card:hover { border-color: var(--teal-mid); box-shadow: var(--shadow); }
+  .stream-card.active { border-color: var(--teal); background: var(--teal-light); }
+  .stream-icon { font-size: 22px; margin-bottom: 5px; }
+  .stream-name { font-size: 12px; font-weight: 600; color: var(--gray-700); line-height: 1.3; }
+  .stream-name-ta { font-size: 11px; color: var(--gray-400); margin-top: 2px; line-height: 1.3; }
+  .stream-card.active .stream-name { color: var(--teal); }
+
+  /* TABS */
+  .tabs { display: flex; border-bottom: 1.5px solid var(--gray-200); margin-bottom: 16px; overflow-x: auto; gap: 0; }
+  .tab { padding: 9px 16px; font-size: 13px; font-weight: 500; color: var(--gray-400); cursor: pointer; border-bottom: 2.5px solid transparent; white-space: nowrap; transition: all 0.15s; margin-bottom: -1.5px; }
+  .tab:hover { color: var(--gray-700); }
+  .tab.active { color: var(--teal); border-bottom-color: var(--teal); }
+
+  /* RESULT CARDS */
+  .results-count { font-size: 12px; color: var(--gray-400); margin-bottom: 12px; }
+  .result-card { background: white; border: 1px solid var(--gray-200); border-radius: var(--radius); padding: 16px; margin-bottom: 10px; box-shadow: var(--shadow); transition: box-shadow 0.15s; }
+  .result-card:hover { box-shadow: var(--shadow-md); }
+  .result-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 8px; }
+  .result-name { font-size: 15px; font-weight: 700; color: var(--gray-900); line-height: 1.3; }
+  .result-meta { font-size: 12px; color: var(--gray-400); margin-top: 3px; }
+  .result-fees { text-align: right; flex-shrink: 0; }
+  .fees-amt { font-size: 17px; font-weight: 700; color: var(--gray-900); }
+  .fees-label { font-size: 10px; color: var(--gray-400); }
+  .seats-label { font-size: 11px; color: var(--gray-400); margin-top: 3px; }
+
+  .badge-row { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 10px; }
+  .badge { display: inline-block; font-size: 11px; padding: 3px 8px; border-radius: 20px; font-weight: 500; }
+  .badge-govt { background: var(--teal-light); color: var(--teal); }
+  .badge-pvt { background: var(--saffron-light); color: #92400E; }
+  .badge-hostel { background: var(--blue-light); color: var(--blue); }
+  .badge-place { background: var(--green-light); color: var(--green); }
+  .badge-tag { background: var(--gray-100); color: var(--gray-600); }
+
+  .cutoff-section { border-top: 1px solid var(--gray-100); padding-top: 10px; }
+  .cutoff-row { display: flex; justify-content: space-between; align-items: center; font-size: 12px; margin-bottom: 5px; }
+  .cutoff-label { color: var(--gray-600); }
+  .cutoff-status { font-weight: 600; }
+  .cutoff-status.ok { color: var(--green); }
+  .cutoff-status.borderline { color: var(--saffron); }
+  .cutoff-status.low { color: var(--red); }
+  .cutoff-bar { height: 6px; background: var(--gray-100); border-radius: 3px; position: relative; overflow: visible; }
+  .cutoff-fill { height: 6px; border-radius: 3px; position: absolute; left: 0; top: 0; transition: width 0.3s; }
+  .fill-ok { background: var(--teal); }
+  .fill-border { background: var(--saffron); }
+  .fill-low { background: var(--red); }
+  .cutoff-marker { position: absolute; top: -4px; width: 2px; height: 14px; background: var(--red); border-radius: 1px; }
+  .cutoff-note { font-size: 10px; color: var(--gray-400); margin-top: 4px; }
+  .result-links { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+  .result-link { font-size: 12px; color: var(--teal); padding: 5px 10px; border: 1px solid var(--teal-light); border-radius: 20px; background: white; cursor: pointer; }
+  .result-link:hover { background: var(--teal-light); }
+
+  /* COURSES PANEL */
+  .course-card { background: white; border: 1px solid var(--gray-200); border-radius: var(--radius); padding: 16px; margin-bottom: 10px; box-shadow: var(--shadow); }
+  .course-title { font-size: 15px; font-weight: 700; margin-bottom: 4px; }
+  .course-desc { font-size: 13px; color: var(--gray-600); margin-bottom: 10px; line-height: 1.5; }
+  .course-info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 10px; }
+  .info-item { background: var(--gray-50); border-radius: var(--radius-sm); padding: 8px 10px; }
+  .info-label { font-size: 10px; color: var(--gray-400); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 2px; }
+  .info-val { font-size: 13px; font-weight: 600; color: var(--gray-800); }
+  .govt-jobs-list { margin-top: 8px; }
+  .govt-jobs-label { font-size: 11px; color: var(--gray-400); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 5px; }
+  .job-tag { display: inline-block; background: var(--green-light); color: var(--green); font-size: 11px; padding: 3px 8px; border-radius: 12px; margin: 2px; font-weight: 500; }
+
+  /* CHATBOT */
+  .chat-section { background: white; border: 1px solid var(--gray-200); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); margin-top: 8px; }
+  .chat-header { background: var(--teal); color: white; padding: 12px 16px; display: flex; align-items: center; gap: 10px; }
+  .chat-avatar { width: 32px; height: 32px; background: rgba(255,255,255,0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 16px; }
+  .chat-title { font-size: 14px; font-weight: 600; }
+  .chat-sub { font-size: 11px; opacity: 0.8; }
+  .chat-messages { height: 260px; overflow-y: auto; padding: 14px; display: flex; flex-direction: column; gap: 10px; background: var(--gray-50); }
+  .msg { max-width: 80%; padding: 9px 12px; border-radius: 12px; font-size: 13px; line-height: 1.5; }
+  .msg-bot { background: white; border: 1px solid var(--gray-200); color: var(--gray-800); align-self: flex-start; border-radius: 4px 12px 12px 12px; }
+  .msg-user { background: var(--teal); color: white; align-self: flex-end; border-radius: 12px 4px 12px 12px; }
+  .quick-replies { padding: 10px 14px; display: flex; flex-wrap: wrap; gap: 6px; border-top: 1px solid var(--gray-100); }
+  .qr-btn { background: white; border: 1px solid var(--teal-light); color: var(--teal); border-radius: 20px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-weight: 500; transition: all 0.15s; }
+  .qr-btn:hover { background: var(--teal); color: white; }
+  .chat-input-row { display: flex; gap: 8px; padding: 10px 14px; border-top: 1px solid var(--gray-200); }
+  .chat-input { flex: 1; border: 1.5px solid var(--gray-200); border-radius: 20px; padding: 8px 14px; font-size: 13px; outline: none; }
+  .chat-input:focus { border-color: var(--teal); }
+  .chat-send { background: var(--teal); color: white; border: none; border-radius: 50%; width: 36px; height: 36px; cursor: pointer; font-size: 16px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+
+  /* DEADLINES TABLE */
+  .deadline-card { background: white; border: 1px solid var(--gray-200); border-radius: var(--radius); padding: 14px 16px; margin-bottom: 8px; display: flex; align-items: flex-start; gap: 14px; box-shadow: var(--shadow); }
+  .deadline-date { background: var(--saffron-light); border: 1px solid var(--saffron-mid); border-radius: 8px; padding: 6px 10px; text-align: center; min-width: 54px; flex-shrink: 0; }
+  .dl-month { font-size: 10px; font-weight: 600; color: #92400E; text-transform: uppercase; }
+  .dl-day { font-size: 20px; font-weight: 700; color: #78350F; line-height: 1; }
+  .dl-name { font-size: 14px; font-weight: 600; color: var(--gray-900); margin-bottom: 3px; }
+  .dl-auth { font-size: 12px; color: var(--gray-400); margin-bottom: 4px; }
+  .dl-note { font-size: 12px; color: var(--gray-600); line-height: 1.4; }
+
+  /* FOOTER */
+  footer { background: var(--gray-900); color: var(--gray-400); text-align: center; padding: 20px 16px; font-size: 12px; line-height: 1.7; }
+  footer strong { color: var(--gray-200); }
+
+  /* NO RESULTS */
+  .no-results { text-align: center; padding: 40px 20px; color: var(--gray-400); }
+  .no-results-icon { font-size: 36px; margin-bottom: 10px; }
+
+  /* SECTION TABS (main) */
+  .main-tabs { display: flex; gap: 4px; margin-bottom: 20px; flex-wrap: wrap; }
+  .main-tab { padding: 8px 16px; border-radius: 20px; border: 1.5px solid var(--gray-200); background: white; color: var(--gray-600); font-size: 13px; font-weight: 500; cursor: pointer; transition: all 0.15s; }
+  .main-tab.active { background: var(--teal); color: white; border-color: var(--teal); }
+  .main-tab:hover:not(.active) { border-color: var(--teal); color: var(--teal); }
+
+  /* RESPONSIVE */
+  @media(max-width: 600px) {
+    .hero h1 { font-size: 20px; }
+    .result-header { flex-direction: column; gap: 6px; }
+    .result-fees { text-align: left; }
+    .course-info-grid { grid-template-columns: 1fr; }
+    .filters { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="logo">
+      <div class="logo-icon">🎓</div>
+      <div>
+        <div class="logo-text" id="logoText">TN Pathway</div>
+        <div class="logo-sub" id="logoSub">Higher Education Guide 2025</div>
+      </div>
+    </div>
+    <div class="lang-toggle">
+      <button class="lang-btn active" onclick="setLang('en')">English</button>
+      <button class="lang-btn" onclick="setLang('ta')">தமிழ்</button>
+    </div>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-inner">
+    <h1 id="heroTitle">Find the right college after your +2 HSC</h1>
+    <p id="heroDesc">Guidance for Tamil Nadu students and parents. Search colleges, check eligibility, compare fees, and understand career paths — in Tamil and English.</p>
+    <div class="hero-stats">
+      <div class="stat-chip"><strong id="statColleges">24</strong><span id="statCollegesLbl">Colleges listed</span></div>
+      <div class="stat-chip"><strong id="statStreams">8</strong><span id="statStreamsLbl">Streams covered</span></div>
+      <div class="stat-chip"><strong>Free</strong><span id="statFreeLbl">Always free</span></div>
+      <div class="stat-chip"><strong id="statLang">🇮🇳 தமிழ் + EN</strong><span id="statLangLbl">Bilingual</span></div>
+    </div>
+  </div>
+</div>
+
+<div class="deadline-wrap">
+  <div class="deadline-banner" id="deadlineBanner">
+    <div class="dl-icon">📅</div>
+    <div>
+      <div class="dl-title" id="dlTitle">Key Application Deadlines</div>
+      <div class="dl-items" id="dlItems">Loading deadlines...</div>
+    </div>
+  </div>
+</div>
+
+<main>
+  <div class="main-tabs">
+    <button class="main-tab active" onclick="showSection('colleges')" id="mainTabColleges">🏛️ Find Colleges</button>
+    <button class="main-tab" onclick="showSection('courses')" id="mainTabCourses">📚 Course Guide</button>
+    <button class="main-tab" onclick="showSection('deadlines')" id="mainTabDeadlines">📅 Deadlines</button>
+    <button class="main-tab" onclick="showSection('chat')" id="mainTabChat">💬 Ask Vazhikatti</button>
+  </div>
+
+  <!-- COLLEGES SECTION -->
+  <div id="section-colleges">
+    <div class="search-block">
+      <div class="section-label" id="lblSearch">Search colleges</div>
+      <div class="search-row">
+        <input class="search-input" id="searchInput" type="text" placeholder="College name, city, or course..." oninput="applyFilters()">
+        <button class="search-btn" onclick="applyFilters()">Search</button>
+      </div>
+
+      <div class="marks-block">
+        <div class="marks-label-row">
+          <span class="marks-label" id="lblMarks">Your HSC Marks (out of 600)</span>
+          <div><span class="marks-val" id="marksDisplay">480</span><span class="marks-denom">&nbsp;/ 600</span></div>
+        </div>
+        <input type="range" min="300" max="600" value="480" id="marksSlider" oninput="updateMarks()">
+        <div class="marks-hint"><span id="marksMin">300 (minimum)</span><span id="marksMax">600 (perfect)</span></div>
+      </div>
+
+      <div class="filters">
+        <select id="catFilter" onchange="applyFilters()">
+          <option value="">All Categories</option>
+          <option value="OC">OC (Open / General)</option>
+          <option value="BC">BC (Backward Class)</option>
+          <option value="MBC">MBC (Most Backward)</option>
+          <option value="SC">SC / ST</option>
+        </select>
+        <select id="distFilter" onchange="applyFilters()">
+          <option value="">All Districts</option>
+          <option>Chennai</option>
+          <option>Madurai</option>
+          <option>Coimbatore</option>
+          <option>Trichy</option>
+          <option>Salem</option>
+          <option>Tirunelveli</option>
+          <option>Vellore</option>
+          <option>Thanjavur</option>
+          <option>Nilgiris</option>
+        </select>
+        <select id="typeFilter" onchange="applyFilters()">
+          <option value="">Govt + Private</option>
+          <option value="Government">Government Only</option>
+          <option value="Private">Private Only</option>
+        </select>
+        <select id="hostelFilter" onchange="applyFilters()">
+          <option value="">Any Hostel</option>
+          <option value="yes">Hostel Available</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="section-label" id="lblStream">Choose stream</div>
+    <div class="stream-grid" id="streamGrid"></div>
+
+    <div class="tabs" id="streamTabs"></div>
+
+    <div class="results-count" id="resultsCount"></div>
+    <div id="resultsArea"></div>
+  </div>
+
+  <!-- COURSES SECTION -->
+  <div id="section-courses" style="display:none">
+    <div class="section-label" id="lblCourseGuide">Course guide &amp; eligibility</div>
+    <div id="coursesArea"></div>
+  </div>
+
+  <!-- DEADLINES SECTION -->
+  <div id="section-deadlines" style="display:none">
+    <div class="section-label" id="lblAllDeadlines">All important dates 2025</div>
+    <div id="deadlinesArea"></div>
+  </div>
+
+  <!-- CHATBOT SECTION -->
+  <div id="section-chat" style="display:none">
+    <div class="chat-section">
+      <div class="chat-header">
+        <div class="chat-avatar">🤖</div>
+        <div>
+          <div class="chat-title" id="chatTitle">Vazhikatti – Your Admission Guide</div>
+          <div class="chat-sub" id="chatSub">Ask me anything about TN college admissions</div>
+        </div>
+      </div>
+      <div class="chat-messages" id="chatMessages"></div>
+      <div class="quick-replies" id="quickReplies"></div>
+      <div class="chat-input-row">
+        <input class="chat-input" id="chatInput" placeholder="Type your question..." onkeydown="if(event.key==='Enter') sendChat()">
+        <button class="chat-send" onclick="sendChat()">➤</button>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <strong>TN Pathway</strong> · Tamil Nadu Higher Education Guide 2025<br>
+  Data sourced from TNEA, TN Health Dept, Anna University, Tamil Nadu Higher Education Dept official portals.<br>
+  Cutoffs are historical estimates — always verify at official portals before applying.<br>
+  <span id="footerNote">Free for all students. No login required.</span>
+</footer>
+
+<script>
+// ===================== DATA LOADING =====================
+let collegesData = [], deadlinesData = [], coursesData = [];
+let currentLang = 'en';
+let selectedStream = '';
+let activeTab = 0;
+
+async function loadData() {
+  try {
+    const [c, d, co] = await Promise.all([
+      fetch('data/colleges.json').then(r => r.json()),
+      fetch('data/deadlines.json').then(r => r.json()),
+      fetch('data/courses.json').then(r => r.json())
+    ]);
+    collegesData = c;
+    deadlinesData = d;
+    coursesData = co;
+    document.getElementById('statColleges').textContent = c.length;
+    document.getElementById('statStreams').textContent = co.length;
+    renderAll();
+  } catch(e) {
+    console.error('Data load error:', e);
+    document.getElementById('resultsArea').innerHTML = '<div class="no-results"><div class="no-results-icon">⚠️</div><p>Could not load data. If running locally, please use a local server (python3 -m http.server).</p></div>';
+  }
+}
+
+// ===================== LANGUAGE =====================
+const T = {
+  en: {
+    logoText: 'TN Pathway', logoSub: 'Higher Education Guide 2025',
+    heroTitle: 'Find the right college after your +2 HSC',
+    heroDesc: 'Guidance for Tamil Nadu students and parents. Search colleges, check eligibility, compare fees, and understand career paths — in Tamil and English.',
+    statCollegesLbl: 'Colleges listed', statStreamsLbl: 'Streams covered', statFreeLbl: 'Always free', statLangLbl: 'Bilingual',
+    dlTitle: 'Key Application Deadlines',
+    lblSearch: 'Search colleges', lblMarks: 'Your HSC Marks (out of 600)',
+    marksMin: '300 (minimum)', marksMax: '600 (perfect)',
+    lblStream: 'Choose stream',
+    mainTabColleges: '🏛️ Find Colleges', mainTabCourses: '📚 Course Guide', mainTabDeadlines: '📅 Deadlines', mainTabChat: '💬 Ask Vazhikatti',
+    lblCourseGuide: 'Course guide & eligibility', lblAllDeadlines: 'All important dates 2025',
+    chatTitle: 'Vazhikatti – Your Admission Guide', chatSub: 'Ask me anything about TN college admissions',
+    footerNote: 'Free for all students. No login required.',
+    tabs: ['All Colleges', 'Engineering', 'Medical', 'Arts & Science', 'Commerce', 'Pharmacy', 'Law', 'B.Ed / Teaching', 'Polytechnic'],
+    eligible: 'Likely Eligible ✓', borderline: 'Borderline ⚠', low: 'Below Cutoff ✗',
+    cutoffEst: 'Cutoff estimate', hostelYes: 'Hostel Available', hostelNo: 'No Hostel',
+    placement: 'Placement', seats: 'Seats', feesYr: 'Fees/year',
+    cutoffNote: 'Red marker = required cutoff · Bar = your marks strength',
+    quickQ: ['Engineering cutoffs', 'MBBS admission', 'Government colleges', 'Hostel options', 'Govt job paths', 'Fees comparison'],
+    welcomeMsg: "Hello! 👋 I'm Vazhikatti, your Tamil Nadu college admission guide.\n\nI can help you with:\n• Which colleges match your marks\n• Cutoff scores by category\n• Fee details and hostel info\n• Government job paths after each degree\n• Application dates and portals\n\nWhat would you like to know?",
+    resultsFound: (n) => `${n} college${n!==1?'s':''} match your profile`,
+    noResults: 'No colleges match — try adjusting your marks or filters',
+    viewWebsite: 'Official Website',
+    applyDeadline: 'Apply deadline',
+    duration: 'Duration',
+    govtJobs: 'Government job paths',
+    avgFees: 'Avg Fees/year',
+    eligibilityReq: 'Eligibility',
+    cutoffBasis: 'Cutoff basis',
+    topCourses: 'Popular courses',
+  },
+  ta: {
+    logoText: 'TN வழிகாட்டி', logoSub: 'உயர்கல்வி தகவல் தளம் 2025',
+    heroTitle: '+2 HSC க்கு பிறகு சரியான கல்லூரி கண்டறியுங்கள்',
+    heroDesc: 'தமிழ்நாடு மாணவர்கள் மற்றும் பெற்றோருக்கான வழிகாட்டுதல். கல்லூரிகளை தேடுங்கள், தகுதியை சரிபாருங்கள், கட்டணங்களை ஒப்பிடுங்கள் — தமிழ் மற்றும் ஆங்கிலத்தில்.',
+    statCollegesLbl: 'கல்லூரிகள்', statStreamsLbl: 'படிப்பு வகைகள்', statFreeLbl: 'எப்போதும் இலவசம்', statLangLbl: '🇮🇳 தமிழ் + EN',
+    dlTitle: 'முக்கியமான விண்ணப்ப தேதிகள்',
+    lblSearch: 'கல்லூரிகளை தேடுங்கள்', lblMarks: 'உங்கள் HSC மதிப்பெண் (600 ல்)',
+    marksMin: '300 (குறைந்தபட்சம்)', marksMax: '600 (முழு மதிப்பெண்)',
+    lblStream: 'படிப்பு வகை தேர்வு',
+    mainTabColleges: '🏛️ கல்லூரி தேடல்', mainTabCourses: '📚 படிப்பு வழிகாட்டி', mainTabDeadlines: '📅 முக்கிய தேதிகள்', mainTabChat: '💬 வழிகாட்டியிடம் கேளுங்கள்',
+    lblCourseGuide: 'படிப்பு வழிகாட்டி & தகுதி நிபந்தனைகள்', lblAllDeadlines: '2025 ல் அனைத்து முக்கிய தேதிகள்',
+    chatTitle: 'வழிகாட்டி – உங்கள் சேர்க்கை உதவியாளர்', chatSub: 'TN கல்லூரி சேர்க்கை பற்றி கேளுங்கள்',
+    footerNote: 'அனைத்து மாணவர்களுக்கும் இலவசம். உள்நுழைவு தேவையில்லை.',
+    tabs: ['அனைத்தும்', 'பொறியியல்', 'மருத்துவம்', 'கலை & அறிவியல்', 'வணிகவியல்', 'மருந்தியல்', 'சட்டம்', 'B.Ed', 'பாலிடெக்னிக்'],
+    eligible: 'தகுதி உள்ளது ✓', borderline: 'எல்லையில் ⚠', low: 'தகுதி இல்லை ✗',
+    cutoffEst: 'கட்-ஆஃப் மதிப்பீடு', hostelYes: 'விடுதி உள்ளது', hostelNo: 'விடுதி இல்லை',
+    placement: 'வேலைவாய்ப்பு', seats: 'இடங்கள்', feesYr: 'கட்டணம்/வருடம்',
+    cutoffNote: 'சிவப்பு = தேவையான கட்-ஆஃப் · பட்டை = உங்கள் மதிப்பெண் வலிமை',
+    quickQ: ['பொறியியல் கட்-ஆஃப்', 'MBBS சேர்க்கை', 'அரசு கல்லூரிகள்', 'விடுதி வசதி', 'அரசு வேலை வழிகள்', 'கட்டண ஒப்பீடு'],
+    welcomeMsg: "வணக்கம்! 👋 நான் வழிகாட்டி, உங்கள் TN கல்லூரி சேர்க்கை உதவியாளர்.\n\nநான் உதவ முடியும்:\n• உங்கள் மதிப்பெண்ணிற்கு பொருந்தும் கல்லூரிகள்\n• வகை வாரியான கட்-ஆஃப் மதிப்பெண்கள்\n• கட்டண விவரங்கள் மற்றும் விடுதி தகவல்\n• ஒவ்வொரு பட்டத்திற்கும் பிறகு அரசு வேலை வழிகள்\n• விண்ணப்ப தேதிகள் மற்றும் போர்ட்டல்கள்\n\nநீங்கள் என்ன தெரிந்துகொள்ள விரும்புகிறீர்கள்?",
+    resultsFound: (n) => `${n} கல்லூரிகள் உங்கள் தகுதிக்கு பொருந்துகின்றன`,
+    noResults: 'பொருந்தும் கல்லூரிகள் இல்லை — மதிப்பெண் அல்லது வடிகட்டியை மாற்றவும்',
+    viewWebsite: 'அதிகாரப்பூர்வ வலைத்தளம்',
+    applyDeadline: 'விண்ணப்ப கடைசி தேதி',
+    duration: 'கோர்ஸ் காலம்',
+    govtJobs: 'அரசு வேலை வழிகள்',
+    avgFees: 'சராசரி கட்டணம்/வருடம்',
+    eligibilityReq: 'தகுதி நிபந்தனைகள்',
+    cutoffBasis: 'கட்-ஆஃப் கணக்கீடு',
+    topCourses: 'பிரபலமான படிப்புகள்',
+  }
+};
+
+function setLang(l) {
+  currentLang = l;
+  document.querySelectorAll('.lang-btn').forEach((b, i) => b.classList.toggle('active', (l === 'en' && i === 0) || (l === 'ta' && i === 1)));
+  const t = T[l];
+  const ids = ['logoText','logoSub','heroTitle','heroDesc','statCollegesLbl','statStreamsLbl','statFreeLbl','statLangLbl','dlTitle','lblSearch','lblMarks','marksMin','marksMax','lblStream','mainTabColleges','mainTabCourses','mainTabDeadlines','mainTabChat','lblCourseGuide','lblAllDeadlines','chatTitle','chatSub','footerNote'];
+  ids.forEach(id => { const el = document.getElementById(id); if(el && t[id]) el.textContent = t[id]; });
+  document.getElementById('searchInput').placeholder = l === 'en' ? 'College name, city, or course...' : 'கல்லூரி பெயர், நகரம் அல்லது படிப்பு...';
+  renderAll();
+}
+
+// ===================== RENDER ALL =====================
+function renderAll() {
+  renderDeadlineBanner();
+  renderStreamGrid();
+  renderStreamTabs();
+  applyFilters();
+  renderCourses();
+  renderDeadlines();
+  renderChat();
+}
+
+// ===================== DEADLINE BANNER =====================
+function renderDeadlineBanner() {
+  const t = T[currentLang];
+  const upcoming = deadlinesData.slice(0, 5);
+  document.getElementById('dlItems').innerHTML = upcoming.map(d => {
+    const dateObj = new Date(d.date);
+    const label = dateObj.toLocaleDateString('en-IN', { day: 'numeric', month: 'short' });
+    return `<div class="dl-item">${currentLang === 'ta' ? d.title_ta : d.title.split(' - ')[0]} · ${label}</div>`;
+  }).join('');
+}
+
+// ===================== STREAM GRID =====================
+function renderStreamGrid() {
+  const grid = document.getElementById('streamGrid');
+  grid.innerHTML = coursesData.map(c => `
+    <div class="stream-card${selectedStream === c.id ? ' active' : ''}" onclick="toggleStream('${c.id}')">
+      <div class="stream-icon">${c.icon}</div>
+      <div class="stream-name">${currentLang === 'ta' ? c.name_ta : c.name}</div>
+    </div>`).join('');
+}
+
+function toggleStream(id) {
+  selectedStream = selectedStream === id ? '' : id;
+  renderStreamGrid();
+  applyFilters();
+}
+
+// ===================== STREAM TABS =====================
+function renderStreamTabs() {
+  const tabs = T[currentLang].tabs;
+  document.getElementById('streamTabs').innerHTML = tabs.map((t, i) =>
+    `<div class="tab${activeTab === i ? ' active' : ''}" onclick="setTab(${i})">${t}</div>`).join('');
+}
+
+function setTab(i) {
+  activeTab = i;
+  renderStreamTabs();
+  applyFilters();
+}
+
+// ===================== FILTERS + RESULTS =====================
+function updateMarks() {
+  document.getElementById('marksDisplay').textContent = document.getElementById('marksSlider').value;
+  applyFilters();
+}
+
+function getCutoff(college, cat) {
+  const y = '2024';
+  const c = college.cutoffs[y];
+  if (!c) return 999;
+  if (cat === 'BC') return c.BC;
+  if (cat === 'MBC') return c.MBC;
+  if (cat === 'SC') return c.SC || c['SC/ST'];
+  return c.OC;
+}
+
+function applyFilters() {
+  const marks = parseInt(document.getElementById('marksSlider').value);
+  const cat = document.getElementById('catFilter').value;
+  const dist = document.getElementById('distFilter').value;
+  const type = document.getElementById('typeFilter').value;
+  const hostel = document.getElementById('hostelFilter').value;
+  const q = document.getElementById('searchInput').value.toLowerCase();
+  const tabStreamMap = ['', 'Engineering', 'Medical', 'Arts & Science', 'Commerce', 'Pharmacy', 'Law', 'Education', 'Polytechnic'];
+  const tabStream = tabStreamMap[activeTab] || '';
+  const catStreamMap = { stream_eng: 'Engineering', stream_med: 'Medical', stream_arts: 'Arts & Science', stream_comm: 'Commerce', stream_pharm: 'Pharmacy', stream_law: 'Law', stream_bed: 'Education', stream_poly: 'Polytechnic' };
+  const catStream = selectedStream ? catStreamMap[selectedStream] : '';
+
+  // For medical, marks are NEET scores (out of 720) not HSC — show all medical if marks above 400
+  const filtered = collegesData.filter(c => {
+    const cutoff = getCutoff(c, cat || 'OC');
+    const isMedical = c.stream === 'Medical';
+    // Medical uses NEET scores, so we use a simplified eligibility check
+    if (isMedical && marks < 480) return false;
+    if (!isMedical && marks < cutoff * 3) return false; // cutoff is out of 200, marks out of 600
+    if (dist && c.district !== dist) return false;
+    if (type && c.type !== type) return false;
+    if (hostel === 'yes' && !c.hostel) return false;
+    if (tabStream && c.stream !== tabStream) return false;
+    if (catStream && c.stream !== catStream) return false;
+    if (q && !c.name.toLowerCase().includes(q) && !c.city.toLowerCase().includes(q) && !c.district.toLowerCase().includes(q) && !c.stream.toLowerCase().includes(q) && !(c.courses_offered || []).some(co => co.toLowerCase().includes(q))) return false;
+    return true;
+  });
+
+  const t = T[currentLang];
+  const area = document.getElementById('resultsArea');
+  document.getElementById('resultsCount').textContent = filtered.length > 0 ? t.resultsFound(filtered.length) : '';
+
+  if (!filtered.length) {
+    area.innerHTML = `<div class="no-results"><div class="no-results-icon">🔍</div><p>${t.noResults}</p></div>`;
+    return;
+  }
+
+  area.innerHTML = filtered.map(c => {
+    const isMedical = c.stream === 'Medical';
+    const cutoff = getCutoff(c, cat || 'OC');
+    // For display: engineering cutoff is out of 200, arts/science out of 100-ish, medical NEET
+    const cutoffDisplay = isMedical ? `NEET ~${cutoff}` : `~${cutoff * 3}`;
+    const eligible = isMedical ? marks >= 480 : marks >= cutoff * 3;
+    const borderline = isMedical ? (marks >= 460 && marks < 480) : (marks >= cutoff * 3 - 15 && marks < cutoff * 3);
+    const pct = isMedical ? Math.min(95, Math.max(20, 50 + (marks - 480) * 0.8)) : Math.min(95, Math.max(10, ((marks - cutoff * 3 + 60) / 90) * 100));
+    const markerPct = isMedical ? 60 : Math.min(95, Math.max(5, ((cutoff * 3) / 600) * 100));
+
+    const statusClass = eligible ? 'ok' : borderline ? 'borderline' : 'low';
+    const statusText = eligible ? t.eligible : borderline ? t.borderline : t.low;
+    const fillClass = eligible ? 'fill-ok' : borderline ? 'fill-border' : 'fill-low';
+
+    const applyBy = c.apply_end ? new Date(c.apply_end).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : 'TBA';
+    const fees = c.fees_per_year >= 100000 ? `₹${(c.fees_per_year / 100000).toFixed(1)}L` : `₹${Math.round(c.fees_per_year / 1000)}K`;
+
+    return `<div class="result-card">
+      <div class="result-header">
+        <div>
+          <div class="result-name">${c.name}</div>
+          <div class="result-meta">📍 ${c.city}, ${c.district} &nbsp;·&nbsp; ${c.stream} &nbsp;·&nbsp; ${c.duration_years} ${currentLang === 'ta' ? 'ஆண்டுகள்' : 'years'}</div>
+        </div>
+        <div class="result-fees">
+          <div class="fees-amt">${fees}</div>
+          <div class="fees-label">${t.feesYr}</div>
+          <div class="seats-label">${t.seats}: ${c.total_seats}</div>
+        </div>
+      </div>
+      <div class="badge-row">
+        <span class="badge ${c.type === 'Government' ? 'badge-govt' : 'badge-pvt'}">${c.type}</span>
+        <span class="badge ${c.hostel ? 'badge-hostel' : 'badge-tag'}">${c.hostel ? t.hostelYes : t.hostelNo}</span>
+        <span class="badge badge-place">${t.placement}: ${c.placement_pct}%</span>
+        ${(c.tags || []).slice(0, 2).map(tg => `<span class="badge badge-tag">${tg}</span>`).join('')}
+      </div>
+      <div class="cutoff-section">
+        <div class="cutoff-row">
+          <span class="cutoff-label">${t.cutoffEst}: ${cutoffDisplay} &nbsp;·&nbsp; ${t.applyDeadline}: ${applyBy}</span>
+          <span class="cutoff-status ${statusClass}">${statusText}</span>
+        </div>
+        <div class="cutoff-bar">
+          <div class="cutoff-fill ${fillClass}" style="width:${Math.round(pct)}%"></div>
+          <div class="cutoff-marker" style="left:${Math.round(markerPct)}%"></div>
+        </div>
+        <div class="cutoff-note">${t.cutoffNote}</div>
+      </div>
+      <div class="result-links">
+        ${c.website ? `<a class="result-link" href="${c.website}" target="_blank" rel="noopener">${t.viewWebsite} ↗</a>` : ''}
+        ${c.admission_via ? `<span class="result-link">📋 ${c.admission_via}</span>` : ''}
+        ${c.govt_job_eligible && c.govt_job_eligible.length ? `<span class="result-link">🏛️ ${c.govt_job_eligible[0]}${c.govt_job_eligible.length > 1 ? ' +' + (c.govt_job_eligible.length - 1) : ''}</span>` : ''}
+      </div>
+    </div>`;
+  }).join('');
+}
+
+// ===================== COURSES =====================
+function renderCourses() {
+  const t = T[currentLang];
+  document.getElementById('coursesArea').innerHTML = coursesData.map(c => `
+    <div class="course-card">
+      <div class="course-title">${c.icon} ${currentLang === 'ta' ? c.name_ta : c.name}</div>
+      <div class="course-desc">${currentLang === 'ta' ? c.description_ta : c.description}</div>
+      <div class="course-info-grid">
+        <div class="info-item">
+          <div class="info-label">${t.duration}</div>
+          <div class="info-val">${c.duration}</div>
+        </div>
+        <div class="info-item">
+          <div class="info-label">${t.avgFees}</div>
+          <div class="info-val">Govt: ₹${Math.round(c.avg_fees_govt/1000)}K &nbsp; Pvt: ₹${c.avg_fees_pvt >= 100000 ? (c.avg_fees_pvt/100000).toFixed(1)+'L' : Math.round(c.avg_fees_pvt/1000)+'K'}</div>
+        </div>
+        <div class="info-item" style="grid-column:1/-1">
+          <div class="info-label">${t.eligibilityReq}</div>
+          <div class="info-val" style="font-weight:400;font-size:12px">${currentLang === 'ta' ? c.eligibility_ta : c.eligibility}</div>
+        </div>
+        <div class="info-item" style="grid-column:1/-1">
+          <div class="info-label">${t.cutoffBasis}</div>
+          <div class="info-val" style="font-weight:400;font-size:12px">${currentLang === 'ta' ? c.cutoff_basis_ta : c.cutoff_basis}</div>
+        </div>
+      </div>
+      <div class="govt-jobs-list">
+        <div class="govt-jobs-label">${t.govtJobs}</div>
+        ${c.govt_jobs.map(j => `<span class="job-tag">${j}</span>`).join('')}
+      </div>
+      <div style="margin-top:10px">
+        <div class="govt-jobs-label">${t.topCourses}</div>
+        ${(c.top_courses || []).map(j => `<span class="badge badge-hostel" style="margin:2px">${j}</span>`).join('')}
+      </div>
+      ${c.admission_portal ? `<div style="margin-top:10px"><a class="result-link" href="${c.admission_portal}" target="_blank" rel="noopener" style="display:inline-block">${t.viewWebsite}: ${c.admission_portal} ↗</a></div>` : ''}
+    </div>`).join('');
+}
+
+// ===================== DEADLINES =====================
+function renderDeadlines() {
+  const t = T[currentLang];
+  document.getElementById('deadlinesArea').innerHTML = deadlinesData.map(d => {
+    const dateObj = new Date(d.date);
+    const day = dateObj.getDate();
+    const month = dateObj.toLocaleDateString('en-IN', { month: 'short' }).toUpperCase();
+    const isPast = dateObj < new Date();
+    return `<div class="deadline-card" style="${isPast ? 'opacity:0.55' : ''}">
+      <div class="deadline-date">
+        <div class="dl-month">${month}</div>
+        <div class="dl-day">${day}</div>
+      </div>
+      <div>
+        <div class="dl-name">${currentLang === 'ta' ? d.title_ta : d.title}</div>
+        <div class="dl-auth">${d.authority}</div>
+        <div class="dl-note">${currentLang === 'ta' ? d.note_ta : d.note}</div>
+        ${d.portal ? `<div style="margin-top:5px"><a href="${d.portal}" target="_blank" rel="noopener" style="font-size:12px">${t.viewWebsite} ↗</a></div>` : ''}
+      </div>
+      ${isPast ? '<span class="badge badge-tag" style="flex-shrink:0;margin-left:auto;align-self:center">Past</span>' : ''}
+    </div>`;
+  }).join('');
+}
+
+// ===================== CHATBOT =====================
+const KB = {
+  engineering: { en: "For Engineering (B.E / B.Tech):\n\n• Admission via TNEA at tnea.ac.in\n• Cutoff = (Maths×2 + Physics + Chemistry) ÷ 2 (out of 200)\n• Government college fees: ~₹50,000/year\n• Private college fees: ₹80,000–₹2,00,000/year\n• Apply by June 5, 2025\n\nGovernment job paths: TNPSC Group 1, RRB JE, ISRO, DRDO, TNEB, TN PWD\n\nTop govt colleges: Anna University CEG, CIT Coimbatore, GCE Salem", ta: "பொறியியல் (B.E / B.Tech) தகவல்:\n\n• tnea.ac.in இல் TNEA வழி சேர்க்கை\n• கட்-ஆஃப் = (கணிதம்×2 + இயற்பியல் + வேதியியல்) ÷ 2 (200 ல்)\n• அரசு கல்லூரி கட்டணம்: ~₹50,000/ஆண்டு\n• தனியார் கல்லூரி கட்டணம்: ₹80,000–₹2,00,000/ஆண்டு\n• கடைசி தேதி: ஜூன் 5, 2025" },
+  mbbs: { en: "For MBBS (Medical):\n\n• NEET score is mandatory — no NEET, no MBBS\n• Admission via TN State Counselling at tnmedicalselection.net\n• Government medical college fees: ~₹13,750/year (very affordable!)\n• Private medical college fees: ₹5L–₹20L/year\n• 85% seats go to TN state quota students\n\nGovernment job: Become a TN Government Doctor after internship\n\nTop govt colleges: GMC Madurai, Stanley Medical Chennai, TMC Tirunelveli", ta: "MBBS (மருத்துவம்) தகவல்:\n\n• NEET மதிப்பெண் கட்டாயம் — NEET இல்லாமல் MBBS இல்லை\n• tnmedicalselection.net இல் TN மாநில ஆலோசனை வழி சேர்க்கை\n• அரசு மருத்துவக் கல்லூரி கட்டணம்: ~₹13,750/ஆண்டு (மிகவும் குறைவு!)\n• 85% இடங்கள் TN மாநில ஒதுக்கீடு மாணவர்களுக்கு" },
+  fees: { en: "Approximate fees across streams (per year):\n\n🏛️ Government Colleges:\n• Engineering: ₹50,000\n• Medical (MBBS): ₹13,750\n• Arts & Science: ₹5,000–₹15,000\n• Pharmacy: ₹22,000\n• Law: ₹3,000\n• Polytechnic: ₹6,000\n\n🏢 Private Colleges:\n• Engineering: ₹80,000–₹2,00,000\n• Medical (MBBS): ₹5L–₹20L\n• Arts & Science: ₹25,000–₹60,000\n• Pharmacy: ₹80,000–₹1,20,000", ta: "அனைத்து படிப்புகளுக்கும் தோராயமான கட்டணங்கள் (ஆண்டிற்கு):\n\n🏛️ அரசு கல்லூரிகள்:\n• பொறியியல்: ₹50,000\n• மருத்துவம்: ₹13,750\n• கலை & அறிவியல்: ₹5,000–₹15,000\n• மருந்தியல்: ₹22,000\n• சட்டம்: ₹3,000\n• பாலிடெக்னிக்: ₹6,000" },
+  govtjobs: { en: "Government job paths by course:\n\n⚙️ Engineering → TNPSC Group 1, RRB JE, ISRO, DRDO, TNEB, TN PWD\n🩺 MBBS → TN Govt Doctor, Army Medical Corps, UPSC (Medical)\n📚 B.A / B.Sc → TNPSC Group 2 & 4, TET, TRB Teacher, SSC CHSL\n📊 B.Com / BBA → SSC CGL, Bank PO, Bank Clerk, RBI\n💊 B.Pharm → Drug Inspector, Govt Hospital Pharmacist\n⚖️ LLB → Judicial Services, Public Prosecutor, Govt Advocate\n🏫 B.Ed → TRB Teacher, KVS, Navodaya Vidyalaya\n🔧 Polytechnic → TNEB, TN PWD, RRB, Indian Army Technical", ta: "படிப்பு வாரியான அரசு வேலை வழிகள்:\n\n⚙️ பொறியியல் → TNPSC குரூப் 1, RRB JE, ISRO, DRDO, TNEB\n🩺 MBBS → TN அரசு மருத்துவர், இராணுவ மருத்துவ படை\n📚 B.A / B.Sc → TNPSC குரூப் 2 & 4, TET, TRB ஆசிரியர்\n📊 B.Com / BBA → SSC CGL, வங்கி PO, வங்கி கிளார்க்\n💊 B.Pharm → மருந்து ஆய்வாளர், அரசு மருத்துவமனை மருந்தாளுநர்\n🏫 B.Ed → TRB ஆசிரியர், KVS, நவோதயா" },
+  hostel: { en: "Colleges with hostel facilities:\n\n✅ Anna University CEG – Boys & Girls hostel\n✅ PSG Tech Coimbatore – On-campus hostel (₹60K/yr)\n✅ VIT Vellore – Mandatory first year (₹90K/yr)\n✅ Govt Medical Colleges – Very affordable govt hostel\n✅ SASTRA Thanjavur – Fully residential campus\n✅ JSS Pharmacy Ooty – Campus hostel\n✅ MKU Madurai – University hostel\n\n❌ Presidency College, DG Vaishnav – No hostel; PG available nearby", ta: "விடுதி வசதியுள்ள கல்லூரிகள்:\n\n✅ அண்ணா பல்கலைக்கழகம் CEG – ஆண்கள் & பெண்கள் விடுதி\n✅ PSG தொழில்நுட்பக் கல்லூரி – வளாக விடுதி\n✅ VIT வேலூர் – முதல் ஆண்டு கட்டாய விடுதி\n✅ அரசு மருத்துவக் கல்லூரிகள் – மிகவும் மலிவான அரசு விடுதி\n✅ SASTRA தஞ்சாவூர் – முழு குடியிருப்பு வளாகம்" },
+  dates: { en: "Key 2025 admission dates:\n\n📅 May 15 – TNEA Engineering registration opens\n📅 Jun 5 – TNEA Engineering last date\n📅 Jun 18 – NEET TN State Counselling Round 1\n📅 Jun 15 – Arts & Science TN Single Window opens\n📅 Jul 10 – Arts & Science last date\n📅 Jun 1 – Law colleges (TNDALU) admission opens\n📅 Jun 15 – B.Ed admission (TNTEU) opens\n\nPro tip: Apply early — don't wait for last day!", ta: "2025 முக்கியமான சேர்க்கை தேதிகள்:\n\n📅 மே 15 – TNEA பொறியியல் பதிவு தொடக்கம்\n📅 ஜூன் 5 – TNEA பொறியியல் கடைசி தேதி\n📅 ஜூன் 18 – NEET TN மாநில ஆலோசனை சுற்று 1\n📅 ஜூன் 15 – கலை & அறிவியல் TN ஒற்றை சாளர தொடக்கம்\n📅 ஜூலை 10 – கலை & அறிவியல் கடைசி தேதி\n\nடிப்: கடைசி நாள் வரை காத்திருக்காதீர்கள்!" },
+  default: { en: "I can help you with:\n\n• Engineering, MBBS, Arts & Science, Commerce, Pharmacy, Law, B.Ed admissions\n• Cutoff marks by category (OC/BC/MBC/SC/ST)\n• Government vs private college fees comparison\n• Hostel availability\n• Government job paths after graduation\n• Application dates and official portals\n\nTry asking: 'What are MBBS cutoffs?' or 'Which colleges have hostel?'", ta: "நான் உதவ முடியும்:\n\n• பொறியியல், MBBS, கலை & அறிவியல், வணிகம், மருந்தியல், சட்டம் சேர்க்கைகள்\n• வகை வாரியான கட்-ஆஃப் மதிப்பெண்கள்\n• அரசு vs தனியார் கல்லூரி கட்டண ஒப்பீடு\n• விடுதி வசதி\n• பட்டத்திற்கு பிறகு அரசு வேலை வழிகள்\n\nகேளுங்கள்: 'MBBS கட்-ஆஃப் என்ன?' அல்லது 'விடுதியுள்ள கல்லூரிகள் எவை?'" }
+};
+
+function renderChat() {
+  const t = T[currentLang];
+  document.getElementById('quickReplies').innerHTML = t.quickQ.map(q => `<button class="qr-btn" onclick="sendChatMsg('${q}')">${q}</button>`).join('');
+  const msgs = document.getElementById('chatMessages');
+  if (!msgs.dataset.initialized) {
+    addBotMsg(t.welcomeMsg);
+    msgs.dataset.initialized = 'true';
+  }
+}
+
+function addBotMsg(text) {
+  const msgs = document.getElementById('chatMessages');
+  const div = document.createElement('div');
+  div.className = 'msg msg-bot';
+  div.style.whiteSpace = 'pre-line';
+  div.textContent = text;
+  msgs.appendChild(div);
+  msgs.scrollTop = msgs.scrollHeight;
+}
+
+function addUserMsg(text) {
+  const msgs = document.getElementById('chatMessages');
+  const div = document.createElement('div');
+  div.className = 'msg msg-user';
+  div.textContent = text;
+  msgs.appendChild(div);
+  msgs.scrollTop = msgs.scrollHeight;
+}
+
+function getBotReply(q) {
+  const ql = q.toLowerCase();
+  const l = currentLang;
+  if (/engineer|tnea|b\.e|b\.tech|cse|ece|mechani|பொறியி/.test(ql)) return KB.engineering[l];
+  if (/mbbs|medical|neet|doctor|மருத்துவ/.test(ql)) return KB.mbbs[l];
+  if (/fee|cost|price|கட்டண|கட்டணம்/.test(ql)) return KB.fees[l];
+  if (/govt job|government job|tnpsc|rrb|upsc|அரசு வேலை/.test(ql)) return KB.govtjobs[l];
+  if (/hostel|accomm|stay|விடுதி/.test(ql)) return KB.hostel[l];
+  if (/date|deadline|when|apply|last date|தேதி|கடைசி/.test(ql)) return KB.dates[l];
+  if (/arts|science|ba|bsc|bcom|கலை|அறிவியல்/.test(ql)) return `${l === 'en' ? 'Arts & Science colleges are the most affordable option in TN.' : 'கலை & அறிவியல் கல்லூரிகள் TN இல் மிகவும் மலிவான விருப்பமாகும்.'}\n\n${KB.fees[l].split('\n').slice(0, 5).join('\n')}\n\n${l === 'en' ? 'Apply via tnahei.in from June 15 onwards.' : 'ஜூன் 15 முதல் tnahei.in மூலம் விண்ணப்பிக்கவும்.'}`;
+  if (/pharmacy|pharma|drug|மருந்தி/.test(ql)) return `${l === 'en' ? 'B.Pharm (4 years) is offered at Govt and Private colleges.\n\nGovt: ₹22,000/year | Private: ₹80K–₹1.2L/year\nTop colleges: Govt College Ooty, JSS Ooty\nGovt jobs: Drug Inspector, Govt Hospital Pharmacist\n\nApply via tnmedicalselection.net' : 'B.Pharm (4 ஆண்டுகள்) அரசு மற்றும் தனியார் கல்லூரிகளில் வழங்கப்படுகிறது.\n\nஅரசு: ₹22,000/ஆண்டு | தனியார்: ₹80K–₹1.2L/ஆண்டு'}`;
+  if (/law|llb|lawyer|advocate|சட்ட/.test(ql)) return `${l === 'en' ? 'Law (BBA LLB - 5 years after +2):\n\nGovt Law College fees: ₹3,000/year (very affordable!)\nAdmission via TNDALU entrance exam or merit\nApply at tndalu.ac.in from June 1\n\nGovt jobs: Judicial Services, Public Prosecutor, Government Advocate' : 'சட்டம் (BBA LLB - +2 க்கு பிறகு 5 ஆண்டுகள்):\n\nஅரசு சட்டக் கல்லூரி கட்டணம்: ₹3,000/ஆண்டு!\nJune 1 முதல் tndalu.ac.in இல் விண்ணப்பிக்கவும்'}`;
+  return KB.default[l];
+}
+
+function sendChat() {
+  const inp = document.getElementById('chatInput');
+  if (!inp.value.trim()) return;
+  sendChatMsg(inp.value.trim());
+  inp.value = '';
+}
+
+function sendChatMsg(text) {
+  addUserMsg(text);
+  setTimeout(() => addBotMsg(getBotReply(text)), 400);
+}
+
+// ===================== SECTION SWITCHING =====================
+function showSection(id) {
+  ['colleges', 'courses', 'deadlines', 'chat'].forEach(s => {
+    document.getElementById(`section-${s}`).style.display = s === id ? '' : 'none';
+  });
+  const tabIds = { colleges: 'mainTabColleges', courses: 'mainTabCourses', deadlines: 'mainTabDeadlines', chat: 'mainTabChat' };
+  document.querySelectorAll('.main-tab').forEach(t => t.classList.remove('active'));
+  document.getElementById(tabIds[id]).classList.add('active');
+}
+
+// ===================== BOOT =====================
+loadData();
+</script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "dl_001",
+    "title": "TNEA Engineering Admission - Registration Opens",
+    "title_ta": "TNEA பொறியியல் சேர்க்கை - பதிவு தொடக்கம்",
+    "stream": "Engineering",
+    "event": "registration_open",
+    "date": "2025-05-15",
+    "authority": "Anna University",
+    "portal": "https://www.tnea.ac.in",
+    "note": "Register with +2 marks, community certificate, nativity certificate",
+    "note_ta": "+2 மதிப்பெண், சமூக சான்று, பூர்வீக சான்று கொண்டு பதிவு செய்யவும்"
+  },
+  {
+    "id": "dl_002",
+    "title": "TNEA Engineering Admission - Last Date to Apply",
+    "title_ta": "TNEA பொறியியல் சேர்க்கை - கடைசி தேதி",
+    "stream": "Engineering",
+    "event": "registration_close",
+    "date": "2025-06-05",
+    "authority": "Anna University",
+    "portal": "https://www.tnea.ac.in",
+    "note": "Do not wait for last day; apply early to avoid server congestion",
+    "note_ta": "கடைசி நாள் வரை காத்திருக்காதீர்கள்; சேவையகம் நெரிசலை தவிர்க்க முன்கூட்டியே விண்ணப்பிக்கவும்"
+  },
+  {
+    "id": "dl_003",
+    "title": "NEET TN State Counselling - Round 1",
+    "title_ta": "NEET TN மாநில ஆலோசனை - சுற்று 1",
+    "stream": "Medical",
+    "event": "counselling_round",
+    "date": "2025-06-18",
+    "authority": "Tamil Nadu Health & Family Welfare",
+    "portal": "https://www.tnmedicalselection.net",
+    "note": "MBBS, BDS, B.Pharm admissions. NEET score mandatory. Apply at tnmedicalselection.net",
+    "note_ta": "MBBS, BDS, B.Pharm சேர்க்கை. NEET மதிப்பெண் கட்டாயம். tnmedicalselection.net இல் விண்ணப்பிக்கவும்"
+  },
+  {
+    "id": "dl_004",
+    "title": "Arts & Science Colleges - TN Single Window Admission",
+    "title_ta": "கலை & அறிவியல் கல்லூரிகள் - TN ஒற்றை சாளர சேர்க்கை",
+    "stream": "Arts & Science",
+    "event": "registration_open",
+    "date": "2025-06-15",
+    "authority": "Tamil Nadu Higher Education Dept",
+    "portal": "https://www.tnahei.in",
+    "note": "Covers Govt and Aided Arts & Science colleges across Tamil Nadu",
+    "note_ta": "தமிழ்நாடு முழுவதும் அரசு மற்றும் உதவி பெறும் கலை & அறிவியல் கல்லூரிகளை உள்ளடக்கியது"
+  },
+  {
+    "id": "dl_005",
+    "title": "Arts & Science Colleges - Last Date to Apply",
+    "title_ta": "கலை & அறிவியல் கல்லூரிகள் - கடைசி தேதி",
+    "stream": "Arts & Science",
+    "event": "registration_close",
+    "date": "2025-07-10",
+    "authority": "Tamil Nadu Higher Education Dept",
+    "portal": "https://www.tnahei.in",
+    "note": "Include all documents: mark sheet, community certificate, transfer certificate",
+    "note_ta": "அனைத்து ஆவணங்களையும் சேர்க்கவும்: மதிப்பெண் பட்டியல், சமூக சான்று, இடமாற்று சான்று"
+  },
+  {
+    "id": "dl_006",
+    "title": "TNEA Polytechnic Admission - Registration",
+    "title_ta": "TNEA பாலிடெக்னிக் சேர்க்கை - பதிவு",
+    "stream": "Polytechnic",
+    "event": "registration_open",
+    "date": "2025-05-15",
+    "authority": "DOTE Tamil Nadu",
+    "portal": "https://www.tnpolytechnicdmissions.ac.in",
+    "note": "Diploma courses after 10th or +2. Apply at DOTE portal.",
+    "note_ta": "10 ஆம் வகுப்பு அல்லது +2 க்கு பிறகு டிப்ளோமா படிப்புகள். DOTE தளத்தில் விண்ணப்பிக்கவும்."
+  },
+  {
+    "id": "dl_007",
+    "title": "VIT VITEEE - Last Chance Applications",
+    "title_ta": "VIT VITEEE - கடைசி வாய்ப்பு விண்ணப்பங்கள்",
+    "stream": "Engineering",
+    "event": "registration_close",
+    "date": "2025-06-30",
+    "authority": "VIT University",
+    "portal": "https://www.vit.ac.in",
+    "note": "VIT accepts applications directly. VITEEE score or JEE/Board marks based admission.",
+    "note_ta": "VIT நேரடியாக விண்ணப்பங்களை ஏற்கிறது. VITEEE மதிப்பெண் அல்லது JEE/Board மதிப்பெண் அடிப்படையில் சேர்க்கை."
+  },
+  {
+    "id": "dl_008",
+    "title": "SRM Institute - SRMJEEE Phase 2 Counselling",
+    "title_ta": "SRM நிறுவனம் - SRMJEEE கட்டம் 2 ஆலோசனை",
+    "stream": "Engineering",
+    "event": "counselling_round",
+    "date": "2025-06-15",
+    "authority": "SRM Institute",
+    "portal": "https://www.srmist.edu.in",
+    "note": "Apply via srmist.edu.in. Board marks also considered for admission.",
+    "note_ta": "srmist.edu.in மூலம் விண்ணப்பிக்கவும். Board மதிப்பெண்களும் சேர்க்கைக்கு கருதப்படுகின்றன."
+  },
+  {
+    "id": "dl_009",
+    "title": "B.Ed Admission - TNTEU",
+    "title_ta": "B.Ed சேர்க்கை - TNTEU",
+    "stream": "Education",
+    "event": "registration_open",
+    "date": "2025-06-15",
+    "authority": "Tamil Nadu Teachers Education University",
+    "portal": "https://www.tnteu.ac.in",
+    "note": "Graduation required for B.Ed. Entry-level for teaching career in TN Govt schools.",
+    "note_ta": "B.Ed க்கு பட்டப்படிப்பு தேவை. TN அரசு பள்ளிகளில் ஆசிரியர் தொழிலுக்கான நுழைவு நிலை."
+  },
+  {
+    "id": "dl_010",
+    "title": "Law Colleges - TNDALU Admission",
+    "title_ta": "சட்டக் கல்லூரிகள் - TNDALU சேர்க்கை",
+    "stream": "Law",
+    "event": "registration_open",
+    "date": "2025-06-01",
+    "authority": "Tamil Nadu Dr. Ambedkar Law University",
+    "portal": "https://www.tndalu.ac.in",
+    "note": "5-year BBA LLB after +2. 3-year LLB after any graduation.",
+    "note_ta": "+2 க்கு பிறகு 5 ஆண்டு BBA LLB. எந்த பட்டப்படிப்புக்கு பிறகும் 3 ஆண்டு LLB."
+  }
+]
